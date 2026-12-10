@@ -1,0 +1,212 @@
+{
+  "mcpServers": {
+    "manim-server": {
+      "command": "C:\\Users\\mishk\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "args": [
+        "C:\\Users\\mishk\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\manim.exe"
+      ],
+      "env": {
+        "MANIM_EXECUTABLE": "C:\\Users\\mishk\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\manim.exe"
+      }
+    },
+    "demo-server": {
+      "args": [
+        "C:\\Users\\mishk\\OneDrive\\Desktop\\MCP\\main.py"
+      ],
+      "command": "C:\\Users\\mishk\\OneDrive\\Desktop\\MCP\\.venv\\Scripts\\python.exe"
+    }
+  },
+  "coworkUserFilesPath": "C:\\Users\\mishk\\Claude",
+  "preferences": {
+    "coworkBrowserToolsEnabled": false,
+    "coworkPreferredBrowser": "built_in",
+    "launchPreviewPersistedWorkspaces": [],
+    "launchPreviewSessionScopedSessions": [],
+    "launchPreviewJarsToDelete": [],
+    "coworkLegacyRootGrantsPruned": true,
+    "coworkScheduledTasksEnabled": false,
+    "coworkHipaaRestricted": false,
+    "orgWorkAcrossAppsDisabled": true,
+    "ccdScheduledTasksEnabled": false,
+    "httpCacheZstdLatched": true,
+    "cameraProcessEndsLatched": true,
+    "httpCacheTestSide": "simple",
+    "httpCacheSizeSide": "no-room",
+    "keptLaunchDiskLatched": "offline",
+    "keptLaunchLatchedOrganization": "5d6e985f-72f0-4f2d-b539-e974a6a50754",
+    "keptLaunchEdgeAnsweredAt": 1796890228000,
+    "keptLaunchCopyAnswers": {},
+    "keptLaunchStoredCopyTag": "W/\"kept.9fccaae118.1796880867.1796890234.c92fe2140e0260d3.fc6b0f88cf9a.09336cc91e07f60f.L02fd83b8ab81f692.fd73eeb674f6d3c7.WOCl9t/O+oYUxCkI0RgvTFoQ1OjcPcVNE6tLyclE2+E=~9tULRgtnNUJd+UHJPrNwXplxWgSTDf+8SfEUj+WKv9w=~SLdDVlsAa2FKt4aCIHLGnIh2GK7hHWpYaE/0uEDBW+8=~K2zQZG6ujR0jSKuFmqhVYzuqEWv5/txOIwlx6yZJDrk=~sn9ygLhEoIhBvTzsBStiVx8alkts4qgwNyDolX9vgw0=~95uIRFEWtUTXqTE4FCEC15nQA+HAI6hQSV8+RmJCoBI=~gCXjfxVFoEtXBhfYmu/eSMBQsMRLiuhOszfpHhzOXhg=~MFFRl98QROWcpEsKD/4SpEUeb7xoJZSJJPXBRLcbgFI=~O/IecA0K40dqPznlsn4uSq1cU/XC0Xn6dj4iTLZyfrA=~Mbv0UDQsW2tAHyKEEziM6H82MtqPtP4Q9tpggLKN1NI=~UHIsnz0viM0o6iLBuCe7+2krkakMh07xCynuhjBSGKQ=~0xICDOCd6LwBLPOBcNfbL3aSrDKf7TDd1sncKhbiVxc=~AlHbnTcPDNhvdgUNMVPgnMQH15l3XtRUVCb1rMOSb1M=~GsWKDMK9/tS6ajq7k1CZT5ktL2+mw1gCgiAl/ND2Yig=~wuSu/AzIIwayVxxOCMnJzPJx226qKlRYLaP32D2SjJ8=~VxnmkEJ4+KfJdxlEzHpkB79K7slaeikODdpU0Ur6akM=~9ik004XLLAGqaGW4uakgN8J/QrIkAN3riy3c76qRcY8=~TzJKHfs/HK2thsN8FdMLo1l05nV/Ra24iorei2zurrQ=~xHbvfEgENG95DNyGThdV3Qb4lMKetautidUnC3gL2O8=~2o7KgFJ8T//5cMc4XyqyzfV2zKT2Ylwft8I1xSJzbgU=~QZV2nguPLZMNO/H3g/LBkr7qCVXGFgnkKtgpf6buk7g=~YE7AxoD0+ItHsnjdJYK0Dtv4rSqqRdWAGOPLdescmJE=~r0aKH+LZCTI38OEXVGzcvcRgCJjU5SFMvppddZ5+P1Q=~LPIJakY0dFy6SjVJluCWFofop/nTjCgwGLmVvnkKFSM=~xRVA8gSOvdlEzsiT5cjjFcWBbMgKAsdSS4i8LV5VXWc=~B4/SwSG+hQVHF7zmie7Cgi30s7wxYv2RcCscNNF4aoo=~WuyLaTMBddBN01RiBi+qVokMeaNayfM+/ohMvqdZ0Tw=~oMQRqtvkZXlzVBs2WjnVH/LcuHTWmCLzZyjun1lNi+w=~54LVWDUgukZAhS/ExAxeLA4YiuFpyu7YBP0BSVU5zPw=~gbm0Bj36uEVTI+J9QOCaSbKjDOdCG+DVs8ObVUhlVb8=~k4L4FPKywI/DiDPVqKu7HiPsazz7CB0KYxWtKy3X3vY=~eYwxv7e6VRxU80b9Dn9WZ3jnHoBM0Mj+ZY5dbbKnTFc=~T11juTh1vGUvRMer8ZgO2lHV7lFJJtfTG8gklQMXM8M=~NfJubJnY3tAQYgiWG4gMjefP2RlH6DB8gIKNO1ry0II=~oVppmhBmE3wNWXrDYy6ATTupd8NT+MBlN1h6dx8wvJ4=~~~~PJyo+WgG+Axe~VnrVhneS3ttl7VQP4Vx9Tx7w3TUpaFkfGbuXWqadAyyovFCYYQyHjNsSPTq/4iIXxFvTZ9BU0l7lx1fXPViT8NnJy7NxSC1g~rcdpF1OIX7dLSnFpmHTj~+4rOip/9HKSWMiftae+UzCMpgqRwQuVb~Rz5ztQLdVwv4WwwBuba/XhLFNCJa~1snoV9i+Vxgs~EWI39kZFEpty5UhuYRzK1bRap8pI3DPCP7mfBojMg6I=\"",
+    "keptLaunchStoredCopyColor": "light",
+    "keptLaunchStoredCopyUrl": "https://claude.ai/",
+    "keptLaunchStoredCopyNotes": [
+      {
+        "tag": "W/\"kept.9fccaae118.1796880867.1796890234.c92fe2140e0260d3.fc6b0f88cf9a.09336cc91e07f60f.L02fd83b8ab81f692.fd73eeb674f6d3c7.WOCl9t/O+oYUxCkI0RgvTFoQ1OjcPcVNE6tLyclE2+E=~9tULRgtnNUJd+UHJPrNwXplxWgSTDf+8SfEUj+WKv9w=~SLdDVlsAa2FKt4aCIHLGnIh2GK7hHWpYaE/0uEDBW+8=~K2zQZG6ujR0jSKuFmqhVYzuqEWv5/txOIwlx6yZJDrk=~sn9ygLhEoIhBvTzsBStiVx8alkts4qgwNyDolX9vgw0=~95uIRFEWtUTXqTE4FCEC15nQA+HAI6hQSV8+RmJCoBI=~gCXjfxVFoEtXBhfYmu/eSMBQsMRLiuhOszfpHhzOXhg=~MFFRl98QROWcpEsKD/4SpEUeb7xoJZSJJPXBRLcbgFI=~O/IecA0K40dqPznlsn4uSq1cU/XC0Xn6dj4iTLZyfrA=~Mbv0UDQsW2tAHyKEEziM6H82MtqPtP4Q9tpggLKN1NI=~UHIsnz0viM0o6iLBuCe7+2krkakMh07xCynuhjBSGKQ=~0xICDOCd6LwBLPOBcNfbL3aSrDKf7TDd1sncKhbiVxc=~AlHbnTcPDNhvdgUNMVPgnMQH15l3XtRUVCb1rMOSb1M=~GsWKDMK9/tS6ajq7k1CZT5ktL2+mw1gCgiAl/ND2Yig=~wuSu/AzIIwayVxxOCMnJzPJx226qKlRYLaP32D2SjJ8=~VxnmkEJ4+KfJdxlEzHpkB79K7slaeikODdpU0Ur6akM=~9ik004XLLAGqaGW4uakgN8J/QrIkAN3riy3c76qRcY8=~TzJKHfs/HK2thsN8FdMLo1l05nV/Ra24iorei2zurrQ=~xHbvfEgENG95DNyGThdV3Qb4lMKetautidUnC3gL2O8=~2o7KgFJ8T//5cMc4XyqyzfV2zKT2Ylwft8I1xSJzbgU=~QZV2nguPLZMNO/H3g/LBkr7qCVXGFgnkKtgpf6buk7g=~YE7AxoD0+ItHsnjdJYK0Dtv4rSqqRdWAGOPLdescmJE=~r0aKH+LZCTI38OEXVGzcvcRgCJjU5SFMvppddZ5+P1Q=~LPIJakY0dFy6SjVJluCWFofop/nTjCgwGLmVvnkKFSM=~xRVA8gSOvdlEzsiT5cjjFcWBbMgKAsdSS4i8LV5VXWc=~B4/SwSG+hQVHF7zmie7Cgi30s7wxYv2RcCscNNF4aoo=~WuyLaTMBddBN01RiBi+qVokMeaNayfM+/ohMvqdZ0Tw=~oMQRqtvkZXlzVBs2WjnVH/LcuHTWmCLzZyjun1lNi+w=~54LVWDUgukZAhS/ExAxeLA4YiuFpyu7YBP0BSVU5zPw=~gbm0Bj36uEVTI+J9QOCaSbKjDOdCG+DVs8ObVUhlVb8=~k4L4FPKywI/DiDPVqKu7HiPsazz7CB0KYxWtKy3X3vY=~eYwxv7e6VRxU80b9Dn9WZ3jnHoBM0Mj+ZY5dbbKnTFc=~T11juTh1vGUvRMer8ZgO2lHV7lFJJtfTG8gklQMXM8M=~NfJubJnY3tAQYgiWG4gMjefP2RlH6DB8gIKNO1ry0II=~oVppmhBmE3wNWXrDYy6ATTupd8NT+MBlN1h6dx8wvJ4=~~~~PJyo+WgG+Axe~VnrVhneS3ttl7VQP4Vx9Tx7w3TUpaFkfGbuXWqadAyyovFCYYQyHjNsSPTq/4iIXxFvTZ9BU0l7lx1fXPViT8NnJy7NxSC1g~rcdpF1OIX7dLSnFpmHTj~+4rOip/9HKSWMiftae+UzCMpgqRwQuVb~Rz5ztQLdVwv4WwwBuba/XhLFNCJa~1snoV9i+Vxgs~EWI39kZFEpty5UhuYRzK1bRap8pI3DPCP7mfBojMg6I=\"",
+        "url": "https://claude.ai/",
+        "appVersion": "18.57950.2"
+      },
+      {
+        "tag": "W/\"kept.2267dda727.1796463583.1796480540.77879d69a683ba01.a993c188cf76.7a9335d9cfc086e9.Lada16a1f08bb5c33.995804ef164f0216.VHT5+G5lSF3z5IWcUU/1RSWMWAFS6iMJp/lasHpSeaU=~dNIe4O5txFR8YP1afNLJRPID+ao8lb5SA+TxAH5GPfQ=~NnCEfB9LfIduIFs+BcbSYFM8tf0HHlVXKPhpy9hBuu0=~K2zQZG6ujR0jSKuFmqhVYzuqEWv5/txOIwlx6yZJDrk=~Hm3gQYNjU+gvf5GvOFpz5E+FyVMwSLb/uKTQUO/b2b4=~hfNaBInfN4GIGCCpn3a10B/QcnO6wWbwBzRIOirPoZM=~R1LJU+9XAMsAhE6IhM1JuDGwsqYXF+0GkiOCe/VoOy4=~MFFRl98QROWcpEsKD/4SpEUeb7xoJZSJJPXBRLcbgFI=~JUm6ZerxejBWs9GZeSdbEkrgpjUF6CybPfwwxd8uleM=~Mbv0UDQsW2tAHyKEEziM6H82MtqPtP4Q9tpggLKN1NI=~9jCPFQkNGUqZQdTUY0JZJWEjyZHJ/2BIIgudTSsE5o0=~8i9zssw3g5XLX96V3oPbNtNyWpCEWhNqA6w2xak5dXc=~yXQ2a9869vpQaAK1PlszIN14bX0XX6v0s7aha2/6Oww=~7Zceyi9C3NbKrpg+vJpiZvCe87VCQmydlnHFHWnLjpw=~4WkO+mg8aJVaREj3Q3GgZzV6a39GnhUZILd+j7ODZCo=~M6LM0U910QeYjeo8Y7Bji5R+wTkEKFCTlPjy8y8EIyE=~TzJKHfs/HK2thsN8FdMLo1l05nV/Ra24iorei2zurrQ=~PLaaRcJAd88s15NXyaoaMU27dAe0I8qjAXa/b3+Xt6g=~CzTWU68uaaWsRU1hlouoMhtbxMEKyknmP4iNxm99Bvc=~gWrsCyKjDMm6PBAC93bcA2t09waUgt+X224MfUS5m+w=~xjIZ5eHQ9Gh+QIMKaX/qBKsyUD/kUVcJ7h+7HZFSFgY=~Hg2rL8gPrpSSghhfFgXRKuC+0WJ3FFK+StEn0tA8+/8=~W47cO1j7gUmhbrMG9LW9o4YpW1GUQ+Bd/m9FlJD7do4=~LPIJakY0dFy6SjVJluCWFofop/nTjCgwGLmVvnkKFSM=~xRVA8gSOvdlEzsiT5cjjFcWBbMgKAsdSS4i8LV5VXWc=~B4/SwSG+hQVHF7zmie7Cgi30s7wxYv2RcCscNNF4aoo=~vOuP7A0QJwuntFFsdmxPJiprI3kulAJoS6JfHgTJRw8=~rSVsLaVuNbDK8YcIIbasLvYygWPW8tq4CuM8LfkHySA=~X++MU3GVc6zfHU9CxJNAvHF3whHTB5pR1TWRI7H/v20=~MS82tIyp0Zx1hpY1zD7EYYAqkvRsyuplghOSDBVE9KI=~k4L4FPKywI/DiDPVqKu7HiPsazz7CB0KYxWtKy3X3vY=~twLf0gAF7QTm38/VJhe4A9wdQoxl8zUYk0c8SmIE7yw=~4vlzQA37HdVyHQtOn/PGDwnzHH7+6CTTscbEStXRFho=~xnyxc2ygz42qFSrkm7SeS44YfUIAKBgZljhAtdG0WhU=~oVppmhBmE3wNWXrDYy6ATTupd8NT+MBlN1h6dx8wvJ4=~~~~PJyo+WgG+Axe~VnrVhneS3ttl7VQP4Vx9Tx7w3TUpaFkfGbuXWqadAyyovFCYYQyHjNsSPTq/4iIXxFvTZ9BU8NnJy7NxSC1g~rcdpF1OIX7dLSnFpmHTj~+4rOip/9HKSWMiftae+UzCMpgqRwQuVb~Rz5ztQLdVwv4WwwBuba/XhLFNCJa~1snoV9i+Vxgs~+zv5x50PFmicTXC+n8Q5gH9OZPTrgNtkb6/C6ZuhUd8=\"",
+        "url": "https://claude.ai/",
+        "appVersion": "18.35363.2"
+      }
+    ],
+    "launchUnthrottledLatched": true,
+    "pageCodeCacheOffLatched": true,
+    "readyHandlerTurnsLatched": true,
+    "mappedScriptTextLatched": true,
+    "launchImageReadLatched": true,
+    "directSaveLatched": true,
+    "launchImportsAfterRequestLatched": true,
+    "crashpadUploadLatched": false,
+    "errorReportsToIntakeLatched": true,
+    "runRecordsToIntakeLatched": true,
+    "bypassPermissionsGateByAccount": {
+      "03b87040-ae7e-48cf-95b3-353e13fcf157": false,
+      "50487f59-92ae-4095-b8a5-acfb3c41698a": false
+    },
+    "coworkWebSearchEnabled": true,
+    "coworkModelAutoFallbackByAccount": {
+      "03b87040-ae7e-48cf-95b3-353e13fcf157": true,
+      "50487f59-92ae-4095-b8a5-acfb3c41698a": true
+    },
+    "remoteToolsDeviceName": "desktop-9f86643",
+    "epitaxyPrefs": {
+      "desktop-frame.paneStore.v1": {
+        "state": {
+          "extraPanesByMode": {},
+          "colWeightsByMode": {},
+          "rowSplit": 0.5,
+          "draftNonce": 0,
+          "lastPrimaryCodeSession": null
+        },
+        "version": 4
+      },
+      "starred-local-code-sessions": [],
+      "starred-cowork-spaces": [],
+      "starred-session-groups": [],
+      "starred-local-routines": [],
+      "dframe-group-scopes": {},
+      "dframe-local-slice": {
+        "pinnedOrder": [],
+        "homeProjectsPinnedOrder": []
+      },
+      "dframe-code-sections": {
+        "50487f59-92ae-4095-b8a5-acfb3c41698a/5d6e985f-72f0-4f2d-b539-e974a6a50754": {
+          "sections": [
+            {
+              "id": "pinned",
+              "kind": "pinned",
+              "v": 2,
+              "name": "",
+              "order": 0,
+              "sortBy": "recency",
+              "ascending": false,
+              "show": {
+                "metadata": false,
+                "emptyGroups": false,
+                "sideChats": false,
+                "slack": true
+              },
+              "collapsed": false,
+              "shown": true
+            },
+            {
+              "id": "routines",
+              "kind": "routines",
+              "v": 2,
+              "name": "",
+              "order": 1,
+              "sortBy": "recency",
+              "ascending": false,
+              "show": {
+                "metadata": false,
+                "emptyGroups": false,
+                "sideChats": false,
+                "slack": true
+              },
+              "collapsed": true,
+              "shown": false
+            },
+            {
+              "id": "sessions",
+              "kind": "sessions",
+              "v": 2,
+              "name": "",
+              "order": 2,
+              "sortBy": "recency",
+              "ascending": false,
+              "show": {
+                "metadata": false,
+                "emptyGroups": false,
+                "sideChats": false,
+                "slack": true
+              },
+              "collapsed": false,
+              "shown": true
+            }
+          ],
+          "migratedFrom": 1,
+          "prefsSeeded": true
+        },
+        "03b87040-ae7e-48cf-95b3-353e13fcf157/f3cbdfa1-4b62-4a34-9434-4669890e5518": {
+          "sections": [
+            {
+              "id": "pinned",
+              "kind": "pinned",
+              "v": 2,
+              "name": "",
+              "order": 0,
+              "sortBy": "recency",
+              "ascending": false,
+              "show": {
+                "metadata": false,
+                "emptyGroups": false,
+                "sideChats": false,
+                "slack": true
+              },
+              "collapsed": false,
+              "shown": true
+            },
+            {
+              "id": "routines",
+              "kind": "routines",
+              "v": 2,
+              "name": "",
+              "order": 1,
+              "sortBy": "recency",
+              "ascending": false,
+              "show": {
+                "metadata": false,
+                "emptyGroups": false,
+                "sideChats": false,
+                "slack": true
+              },
+              "collapsed": true,
+              "shown": false
+            },
+            {
+              "id": "sessions",
+              "kind": "sessions",
+              "v": 2,
+              "name": "",
+              "order": 2,
+              "sortBy": "recency",
+              "ascending": false,
+              "show": {
+                "metadata": false,
+                "emptyGroups": false,
+                "sideChats": false,
+                "slack": true
+              },
+              "collapsed": false,
+              "shown": true
+            }
+          ],
+          "migratedFrom": 1,
+          "prefsSeeded": true
+        }
+      }
+    }
+  }
+}
